@@ -1,7 +1,7 @@
 {
   "rule": "https://github.com/ippcteam/SN21-adtao/blob/main/docs/SN21_MODEL_PRIVACY.md",
   "from": "2026-11-16",
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "released": [
     {
       "digest": "sha256:f3588a4bb55c9b51a6afa3f06c8b637320765cbf0fb24945e8b1ac587e9c22af",
@@ -354,6 +354,94 @@
       "reason": "left_earning_set",
       "closed_since": "2026-11-21",
       "copy": "ghcr.io/adtaoai/sn21-released@sha256:f5d6b6179f5599da7163e777ab4a3d61968ce43e1f644e12f3331db10c9fbf73"
+    },
+    {
+      "digest": "sha256:014c14114c4b0adc182871f2c7843fec02997bcdb21599df9ec68320a14a3bfd",
+      "hotkey": "5FCiHj1RATFdGC8GV1R1XJF1vddnbG4bc2FsLb4jKGmM5jzr",
+      "released_on": "2026-11-29",
+      "reason": "left_earning_set",
+      "closed_since": "2026-11-24",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:014c14114c4b0adc182871f2c7843fec02997bcdb21599df9ec68320a14a3bfd"
+    },
+    {
+      "digest": "sha256:125dbc4666e066dcd1d0e0c2ab62906e38e4d26c9019784647a7187caf2fd2a4",
+      "hotkey": "5HgbugDJakxAu8xCdPZSn7bmfVDeMatSDt1vR3MTGj43LrLw",
+      "released_on": "2026-11-29",
+      "reason": "left_earning_set",
+      "closed_since": "2026-11-22",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:125dbc4666e066dcd1d0e0c2ab62906e38e4d26c9019784647a7187caf2fd2a4"
+    },
+    {
+      "digest": "sha256:152bf2c648a98100ef06680592950cf773c7336479b99c0cdd8543bf47b6b84c",
+      "hotkey": "5CkN6VWrAKs4xK4X3DF2wwXB4QFnWEQHfKXXqzYFLrkBM5mp",
+      "released_on": "2026-11-29",
+      "reason": "left_earning_set",
+      "closed_since": "2026-11-24",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:152bf2c648a98100ef06680592950cf773c7336479b99c0cdd8543bf47b6b84c"
+    },
+    {
+      "digest": "sha256:5781b7ea24fb3513e53d0343216b5d9564b201f5bff2807b47b0485ae1d5da33",
+      "hotkey": "5FcTfk7jdnBa9cFGzS3NhWJ5UzyxkWv2Y2qxghRZTekE6vV3",
+      "released_on": "2026-11-29",
+      "reason": "left_earning_set",
+      "closed_since": "2026-11-23",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:5781b7ea24fb3513e53d0343216b5d9564b201f5bff2807b47b0485ae1d5da33"
+    },
+    {
+      "digest": "sha256:6e48dc57676a3ca719d3a5aa43decf31274a2b22bc19bc88f7760bcdf9a75478",
+      "hotkey": "5CJqUWqttYTAUebuSdUZY8xQ3Qbwr3TuktkGxhs7fUmxzDeb",
+      "released_on": "2026-11-29",
+      "reason": "left_earning_set",
+      "closed_since": "2026-11-21",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:6e48dc57676a3ca719d3a5aa43decf31274a2b22bc19bc88f7760bcdf9a75478"
+    },
+    {
+      "digest": "sha256:b737ea5eecb83cf616eaf5d9575a43192086a1db2c91085dec338dd0c89f2718",
+      "hotkey": "5Ebud62x7YLbqzLJsVjRXjq2PJMs3v5ZiMGhvC7PM6RoL5yD",
+      "released_on": "2026-11-29",
+      "reason": "left_earning_set",
+      "closed_since": "2026-11-24",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:b737ea5eecb83cf616eaf5d9575a43192086a1db2c91085dec338dd0c89f2718"
+    },
+    {
+      "digest": "sha256:b8bd8cd67de3a2a7b7643e3e60451dc5366c0464a728b227867fa829cce14d0b",
+      "hotkey": "5D4chHCmrUY7XZg7uz3UX213LVWg3fHiQcptsRiBs5ZZfCcW",
+      "released_on": "2026-11-29",
+      "reason": "left_earning_set",
+      "closed_since": "2026-11-24",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:b8bd8cd67de3a2a7b7643e3e60451dc5366c0464a728b227867fa829cce14d0b"
+    },
+    {
+      "digest": "sha256:c2578a70176b3abe9f72352c8b4fe50dc3c68d1c4c7cf17f652359e8df28d999",
+      "hotkey": "5CAFWMqQtq8y8YMwRWhp9SDS55uQ9gLtnmNFF9oNDWdWnyWE",
+      "released_on": "2026-11-29",
+      "reason": "left_earning_set",
+      "closed_since": "2026-11-21",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:c2578a70176b3abe9f72352c8b4fe50dc3c68d1c4c7cf17f652359e8df28d999"
+    },
+    {
+      "digest": "sha256:cfe8be1f9ac6f15d74c31bdb8a7583ec024adf719746b8ab8ee733057843a731",
+      "hotkey": "5Dk51DwVbjG61zbLkJZ9kUedTMXYGM2HswJeiXUszZzgmyRj",
+      "released_on": "2026-11-29",
+      "reason": "left_earning_set",
+      "closed_since": "2026-11-21",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:cfe8be1f9ac6f15d74c31bdb8a7583ec024adf719746b8ab8ee733057843a731"
+    },
+    {
+      "digest": "sha256:ed03abac4eb57f049e783975821ba0ce52cc3fa3f48fda037688621c114c91b6",
+      "hotkey": "5FxgYkTahydu8oD6DUefgCuaGsAMqd24zt8A4MYeZvHYhu5B",
+      "released_on": "2026-11-29",
+      "reason": "left_earning_set",
+      "closed_since": "2026-11-21",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:ed03abac4eb57f049e783975821ba0ce52cc3fa3f48fda037688621c114c91b6"
+    },
+    {
+      "digest": "sha256:f05e6d6b9e07f32157dbe1a290e8223455bd9dfd0c55e4a9e689885ecd477562",
+      "hotkey": "5CtypKXLdFhfcJzjFiRfB7GdxYLHuJ4dzsYLWyPBac1J3TaM",
+      "released_on": "2026-11-29",
+      "reason": "left_earning_set",
+      "closed_since": "2026-11-24",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:f05e6d6b9e07f32157dbe1a290e8223455bd9dfd0c55e4a9e689885ecd477562"
     }
   ]
 }
