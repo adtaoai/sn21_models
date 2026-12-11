@@ -3,7 +3,7 @@
 Models released under the SN21 model release rule ([SN21_MODEL_PRIVACY.md](https://github.com/ippcteam/SN21-adtao/blob/main/docs/SN21_MODEL_PRIVACY.md)).
 A released digest stays released. `copy` is the operator's public copy of the same digest.
 
-Rule observed from 2026-11-16; list as of 2026-12-10. Machine-readable: [released.json](released.json).
+Rule observed from 2026-11-16; list as of 2026-12-11. Machine-readable: [released.json](released.json).
 
 | Released on | Reason | Hotkey | Digest | Copy |
 | :--- | :--- | :--- | :--- | :--- |
@@ -88,3 +88,6 @@ Rule observed from 2026-11-16; list as of 2026-12-10. Machine-readable: [release
 | 2026-12-09 | left_earning_set | `5FcTfk7jdnBa9cFGzS3NhWJ5UzyxkWv2Y2qxghRZTekE6vV3` | `sha256:5b368a8788abfbc70d16155927b5bcd899c8ed2e12f5436bce62483ad92a3d29` | `ghcr.io/adtaoai/sn21-released@sha256:5b368a8788abfbc70d16155927b5bcd899c8ed2e12f5436bce62483ad92a3d29` |
 | 2026-12-09 | left_earning_set | `5FCiHj1RATFdGC8GV1R1XJF1vddnbG4bc2FsLb4jKGmM5jzr` | `sha256:a2e226ebdbee9bab46ddd162ef5f7d520a348da558c995236fb3d5810808c7f4` | `ghcr.io/adtaoai/sn21-released@sha256:a2e226ebdbee9bab46ddd162ef5f7d520a348da558c995236fb3d5810808c7f4` |
 | 2026-12-10 | left_earning_set | `5Evf2ADD2sTo2whLDSyArbU9rVDVHd7ggAWy47y9GreovoUX` | `sha256:6e92184b56e5cd8708656d6ddd815a40228773fcd6a0e1abd78556af694c4b68` | `ghcr.io/adtaoai/sn21-released@sha256:6e92184b56e5cd8708656d6ddd815a40228773fcd6a0e1abd78556af694c4b68` |
+| 2026-12-11 | left_earning_set | `5HgbugDJakxAu8xCdPZSn7bmfVDeMatSDt1vR3MTGj43LrLw` | `sha256:74b641eed4289662e9741dd576de678001ddcb7724b85c13f8904288df1a663d` | `ghcr.io/adtaoai/sn21-released@sha256:74b641eed4289662e9741dd576de678001ddcb7724b85c13f8904288df1a663d` |
+| 2026-12-11 | left_earning_set | `5FXK4bFqKpuQQuXWCeU59JA3D9AuzHduSXJeUghE2vKdAv7H` | `sha256:a4ddd88a8fced7951b206a5c679fc23cdccd1635bf0a7a3b2149c33ef2b6ab2a` | `ghcr.io/adtaoai/sn21-released@sha256:a4ddd88a8fced7951b206a5c679fc23cdccd1635bf0a7a3b2149c33ef2b6ab2a` |
+| 2026-12-11 | left_earning_set | `5Da546XAqKTNfhHF5zzTWB6LhjpJXfGx5ayhryA9A5dDeLsB` | `sha256:bea884bfbb618daec6f4349e7d4129a8f12f35b888768335203b00e64788cc3d` | `ghcr.io/adtaoai/sn21-released@sha256:bea884bfbb618daec6f4349e7d4129a8f12f35b888768335203b00e64788cc3d` |
