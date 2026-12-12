@@ -3,7 +3,7 @@
 Models released under the SN21 model release rule ([SN21_MODEL_PRIVACY.md](https://github.com/ippcteam/SN21-adtao/blob/main/docs/SN21_MODEL_PRIVACY.md)).
 A released digest stays released. `copy` is the operator's public copy of the same digest.
 
-Rule observed from 2026-11-16; list as of 2026-12-11. Machine-readable: [released.json](released.json).
+Rule observed from 2026-11-16; list as of 2026-12-12. Machine-readable: [released.json](released.json).
 
 | Released on | Reason | Hotkey | Digest | Copy |
 | :--- | :--- | :--- | :--- | :--- |
@@ -91,3 +91,9 @@ Rule observed from 2026-11-16; list as of 2026-12-11. Machine-readable: [release
 | 2026-12-11 | left_earning_set | `5HgbugDJakxAu8xCdPZSn7bmfVDeMatSDt1vR3MTGj43LrLw` | `sha256:74b641eed4289662e9741dd576de678001ddcb7724b85c13f8904288df1a663d` | `ghcr.io/adtaoai/sn21-released@sha256:74b641eed4289662e9741dd576de678001ddcb7724b85c13f8904288df1a663d` |
 | 2026-12-11 | left_earning_set | `5FXK4bFqKpuQQuXWCeU59JA3D9AuzHduSXJeUghE2vKdAv7H` | `sha256:a4ddd88a8fced7951b206a5c679fc23cdccd1635bf0a7a3b2149c33ef2b6ab2a` | `ghcr.io/adtaoai/sn21-released@sha256:a4ddd88a8fced7951b206a5c679fc23cdccd1635bf0a7a3b2149c33ef2b6ab2a` |
 | 2026-12-11 | left_earning_set | `5Da546XAqKTNfhHF5zzTWB6LhjpJXfGx5ayhryA9A5dDeLsB` | `sha256:bea884bfbb618daec6f4349e7d4129a8f12f35b888768335203b00e64788cc3d` | `ghcr.io/adtaoai/sn21-released@sha256:bea884bfbb618daec6f4349e7d4129a8f12f35b888768335203b00e64788cc3d` |
+| 2026-12-12 | left_earning_set | `5Ebud62x7YLbqzLJsVjRXjq2PJMs3v5ZiMGhvC7PM6RoL5yD` | `sha256:64f7b0d4d287562d2935cbd47392dd3b71939b25c7f0e85d2da5622fb73301a2` | `ghcr.io/adtaoai/sn21-released@sha256:64f7b0d4d287562d2935cbd47392dd3b71939b25c7f0e85d2da5622fb73301a2` |
+| 2026-12-12 | left_earning_set | `5CAFWMqQtq8y8YMwRWhp9SDS55uQ9gLtnmNFF9oNDWdWnyWE` | `sha256:6b9fb4d60d8f1d910a959237a93903e3f25076daad1cb54987e8dfd5bb500b0b` | `ghcr.io/adtaoai/sn21-released@sha256:6b9fb4d60d8f1d910a959237a93903e3f25076daad1cb54987e8dfd5bb500b0b` |
+| 2026-12-12 | left_earning_set | `5EjZ1UnMNfTz9sFeZUbHR5H5B5iZ6mRJVWaAw8WEHBLF2dXZ` | `sha256:9bcd8ac4dbd26a114f6f04073d7c0ebee5fa6411f6528c310ee54298b61fd32a` | `ghcr.io/adtaoai/sn21-released@sha256:9bcd8ac4dbd26a114f6f04073d7c0ebee5fa6411f6528c310ee54298b61fd32a` |
+| 2026-12-12 | left_earning_set | `5D4chHCmrUY7XZg7uz3UX213LVWg3fHiQcptsRiBs5ZZfCcW` | `sha256:b40f7f0a04cea7f25603eea95dc572056292312ebed159706a4a8e3c57481d7f` | `ghcr.io/adtaoai/sn21-released@sha256:b40f7f0a04cea7f25603eea95dc572056292312ebed159706a4a8e3c57481d7f` |
+| 2026-12-12 | left_earning_set | `5FWe3gy4HKs1otRjd994JEtJ3rXiVvNEPXJQyWxjAyo9fCaG` | `sha256:c480f5734db3d21c5f6bd657fdafe66e447a166108095ab9b9667d470b814ebb` | `ghcr.io/adtaoai/sn21-released@sha256:c480f5734db3d21c5f6bd657fdafe66e447a166108095ab9b9667d470b814ebb` |
+| 2026-12-12 | left_earning_set | `5Dk51DwVbjG61zbLkJZ9kUedTMXYGM2HswJeiXUszZzgmyRj` | `sha256:e6a379b32d1806d3d92870a1d5f823357c87626aee1a8e18f870b4c0ab6f0b38` | `ghcr.io/adtaoai/sn21-released@sha256:e6a379b32d1806d3d92870a1d5f823357c87626aee1a8e18f870b4c0ab6f0b38` |
