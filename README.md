@@ -3,7 +3,7 @@
 Models released under the SN21 model release rule ([SN21_MODEL_PRIVACY.md](https://github.com/ippcteam/SN21-adtao/blob/main/docs/SN21_MODEL_PRIVACY.md)).
 A released digest stays released. `copy` is the operator's public copy of the same digest.
 
-Rule observed from 2026-11-16; list as of 2026-12-13. Machine-readable: [released.json](released.json).
+Rule observed from 2026-11-16; list as of 2026-12-14. Machine-readable: [released.json](released.json).
 
 | Released on | Reason | Hotkey | Digest | Copy |
 | :--- | :--- | :--- | :--- | :--- |
@@ -104,3 +104,13 @@ Rule observed from 2026-11-16; list as of 2026-12-13. Machine-readable: [release
 | 2026-12-13 | left_earning_set | `5HgbugDJakxAu8xCdPZSn7bmfVDeMatSDt1vR3MTGj43LrLw` | `sha256:9d9ea1062e2c1ca715fc856db9549348909a2d5b62442daba9d093c80428aeb5` | `ghcr.io/adtaoai/sn21-released@sha256:9d9ea1062e2c1ca715fc856db9549348909a2d5b62442daba9d093c80428aeb5` |
 | 2026-12-13 | left_earning_set | `5FCiHj1RATFdGC8GV1R1XJF1vddnbG4bc2FsLb4jKGmM5jzr` | `sha256:e1eaa9b4e3beaf3f52f01ccef6641cb110befe2c38751d95a9ae6b6d9c6a6fbb` | `ghcr.io/adtaoai/sn21-released@sha256:e1eaa9b4e3beaf3f52f01ccef6641cb110befe2c38751d95a9ae6b6d9c6a6fbb` |
 | 2026-12-13 | left_earning_set | `5Evf2ADD2sTo2whLDSyArbU9rVDVHd7ggAWy47y9GreovoUX` | `sha256:fe5c50149bd312cae05cf838d0904d97fce3c138dc51844071d861558353ba96` | `ghcr.io/adtaoai/sn21-released@sha256:fe5c50149bd312cae05cf838d0904d97fce3c138dc51844071d861558353ba96` |
+| 2026-12-14 | left_earning_set | `5Evf2ADD2sTo2whLDSyArbU9rVDVHd7ggAWy47y9GreovoUX` | `sha256:0b05e4c31f672d98fdb95835340fc728fc5cd59b3dad74dc48680cef2bc55456` | `ghcr.io/adtaoai/sn21-released@sha256:0b05e4c31f672d98fdb95835340fc728fc5cd59b3dad74dc48680cef2bc55456` |
+| 2026-12-14 | left_earning_set | `5CtypKXLdFhfcJzjFiRfB7GdxYLHuJ4dzsYLWyPBac1J3TaM` | `sha256:238091ea1c5c2aaa94e9cc7d876e095a7946a0593674eb5cb024f25a320ea82d` | `ghcr.io/adtaoai/sn21-released@sha256:238091ea1c5c2aaa94e9cc7d876e095a7946a0593674eb5cb024f25a320ea82d` |
+| 2026-12-14 | left_earning_set | `5Dk51DwVbjG61zbLkJZ9kUedTMXYGM2HswJeiXUszZzgmyRj` | `sha256:2f629923391e935358df4af23e3f3dcb2564204b527ca4b2525024088a32add2` | `ghcr.io/adtaoai/sn21-released@sha256:2f629923391e935358df4af23e3f3dcb2564204b527ca4b2525024088a32add2` |
+| 2026-12-14 | left_earning_set | `5FcTfk7jdnBa9cFGzS3NhWJ5UzyxkWv2Y2qxghRZTekE6vV3` | `sha256:89453638e452baeecf72bfce18341d1d449e95fdb97864f744eff819c56621e3` | `ghcr.io/adtaoai/sn21-released@sha256:89453638e452baeecf72bfce18341d1d449e95fdb97864f744eff819c56621e3` |
+| 2026-12-14 | left_earning_set | `5CyNhxetppJbbjneqkSN12mZpodk9e7GvPV2nLSJ8agPY2zu` | `sha256:bfeed479fe1e00bbd7c497e791220932d6f1ef61378a689e02ee4a64510e233b` | `ghcr.io/adtaoai/sn21-released@sha256:bfeed479fe1e00bbd7c497e791220932d6f1ef61378a689e02ee4a64510e233b` |
+| 2026-12-14 | left_earning_set | `5FxgYkTahydu8oD6DUefgCuaGsAMqd24zt8A4MYeZvHYhu5B` | `sha256:d2079e6a999621659b71803f7c355bf82e50f813a4bac0b6ffc6afc5dc24c478` | `ghcr.io/adtaoai/sn21-released@sha256:d2079e6a999621659b71803f7c355bf82e50f813a4bac0b6ffc6afc5dc24c478` |
+| 2026-12-14 | left_earning_set | `5HL5P5XRPyEa3RRMSgJw15YBjYwKHxBeEwWPdE8Pw84AEmGu` | `sha256:dbfc0b4802df2ce356ad262ebfc4587dde12b89ee88a8032df7aca1bbf1bdaf1` | `ghcr.io/adtaoai/sn21-released@sha256:dbfc0b4802df2ce356ad262ebfc4587dde12b89ee88a8032df7aca1bbf1bdaf1` |
+| 2026-12-14 | left_earning_set | `5D4chHCmrUY7XZg7uz3UX213LVWg3fHiQcptsRiBs5ZZfCcW` | `sha256:eb0f1bb28c4e16d0609d195b089d3345118266a9644a050d5e297fba80566505` | `ghcr.io/adtaoai/sn21-released@sha256:eb0f1bb28c4e16d0609d195b089d3345118266a9644a050d5e297fba80566505` |
+| 2026-12-14 | left_earning_set | `5CJqUWqttYTAUebuSdUZY8xQ3Qbwr3TuktkGxhs7fUmxzDeb` | `sha256:eb63319401a0289e7d0185f86170e45df784a75f88bf5466358461bce1a6b193` | `ghcr.io/adtaoai/sn21-released@sha256:eb63319401a0289e7d0185f86170e45df784a75f88bf5466358461bce1a6b193` |
+| 2026-12-14 | left_earning_set | `5CAFWMqQtq8y8YMwRWhp9SDS55uQ9gLtnmNFF9oNDWdWnyWE` | `sha256:f6fa50254bc3796eeebc8e28e518bccf01327b7974613c7e5505ef20ae69eee5` | `ghcr.io/adtaoai/sn21-released@sha256:f6fa50254bc3796eeebc8e28e518bccf01327b7974613c7e5505ef20ae69eee5` |
