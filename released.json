@@ -1,7 +1,7 @@
 {
   "rule": "https://github.com/ippcteam/SN21-adtao/blob/main/docs/SN21_MODEL_PRIVACY.md",
   "from": "2026-11-16",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "released": [
     {
       "digest": "sha256:f3588a4bb55c9b51a6afa3f06c8b637320765cbf0fb24945e8b1ac587e9c22af",
@@ -898,6 +898,78 @@
       "reason": "left_earning_set",
       "closed_since": "2026-12-09",
       "copy": "ghcr.io/adtaoai/sn21-released@sha256:a6cbd7175de367751fa4221697a0a143e13cb03e82037ad434e216f0f1f94be2"
+    },
+    {
+      "digest": "sha256:04f95d83d269e0ec8672798aef29e9ef56454bba4b8726aadc07e5ef6598a627",
+      "hotkey": "5CkN6VWrAKs4xK4X3DF2wwXB4QFnWEQHfKXXqzYFLrkBM5mp",
+      "released_on": "2026-12-16",
+      "reason": "left_earning_set",
+      "closed_since": "2026-12-11",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:04f95d83d269e0ec8672798aef29e9ef56454bba4b8726aadc07e5ef6598a627"
+    },
+    {
+      "digest": "sha256:0723691d6fd91fae6a25ff177e93da6a784097a3204357fb7f299dca9255a40f",
+      "hotkey": "5HnHgMUDq4DvpH9rCByNXudSiPURH9nxzdwKYAGmQP1NZbdX",
+      "released_on": "2026-12-16",
+      "reason": "left_earning_set",
+      "closed_since": "2026-12-10",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:0723691d6fd91fae6a25ff177e93da6a784097a3204357fb7f299dca9255a40f"
+    },
+    {
+      "digest": "sha256:5634426d30b91f8bb548dd4909f1f7a7670053d66ffe5778a67afa3cb4dfa0e3",
+      "hotkey": "5CyNhxetppJbbjneqkSN12mZpodk9e7GvPV2nLSJ8agPY2zu",
+      "released_on": "2026-12-16",
+      "reason": "left_earning_set",
+      "closed_since": "2026-12-11",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:5634426d30b91f8bb548dd4909f1f7a7670053d66ffe5778a67afa3cb4dfa0e3"
+    },
+    {
+      "digest": "sha256:5d3dffc1ecc375263a52bcda2a2491bdcb44db6c33e96a85c861b8ea24ee2dcb",
+      "hotkey": "5DCQmtPNh6pgFqbwXGJufjyWgxTfuK9e7gr5gouSrymQE8mC",
+      "released_on": "2026-12-16",
+      "reason": "left_earning_set",
+      "closed_since": "2026-12-10",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:5d3dffc1ecc375263a52bcda2a2491bdcb44db6c33e96a85c861b8ea24ee2dcb"
+    },
+    {
+      "digest": "sha256:81c8dd6a16318a4d2f21b1177fdb2c79928b579d773c214fe854d924be698f4d",
+      "hotkey": "5EADHaLRcaynaWjpZNL4LMDw3yDmAzDsxMFBcB2vtN2EhoSw",
+      "released_on": "2026-12-16",
+      "reason": "left_earning_set",
+      "closed_since": "2026-12-02",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:81c8dd6a16318a4d2f21b1177fdb2c79928b579d773c214fe854d924be698f4d"
+    },
+    {
+      "digest": "sha256:a48f87f9c114c25d61b0adb6941f7ba764a8e4755f9a909a60ac20ddd0350ee9",
+      "hotkey": "5HL5P5XRPyEa3RRMSgJw15YBjYwKHxBeEwWPdE8Pw84AEmGu",
+      "released_on": "2026-12-16",
+      "reason": "left_earning_set",
+      "closed_since": "2026-12-10",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:a48f87f9c114c25d61b0adb6941f7ba764a8e4755f9a909a60ac20ddd0350ee9"
+    },
+    {
+      "digest": "sha256:a57fb434ed5091dd7ec25e2f90ba5d0cf94574f98050e7bf84e15c934302d844",
+      "hotkey": "5FRtbuEpXt2Bqy5Q1Px4GXK6QLUgEVSsmpefbJ2x9mDkg3FK",
+      "released_on": "2026-12-16",
+      "reason": "left_earning_set",
+      "closed_since": "2026-12-02",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:a57fb434ed5091dd7ec25e2f90ba5d0cf94574f98050e7bf84e15c934302d844"
+    },
+    {
+      "digest": "sha256:b99e4c9050ba91a403b0f181db5b41d2da8dcaf4d5a4757dd4fb60779f3b097a",
+      "hotkey": "5D4chHCmrUY7XZg7uz3UX213LVWg3fHiQcptsRiBs5ZZfCcW",
+      "released_on": "2026-12-16",
+      "reason": "left_earning_set",
+      "closed_since": "2026-12-10",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:b99e4c9050ba91a403b0f181db5b41d2da8dcaf4d5a4757dd4fb60779f3b097a"
+    },
+    {
+      "digest": "sha256:ed93aa646f4046f0894bc740a7c9d38f1fbe9601f5b15d80bce70383021572f7",
+      "hotkey": "5FCiHj1RATFdGC8GV1R1XJF1vddnbG4bc2FsLb4jKGmM5jzr",
+      "released_on": "2026-12-16",
+      "reason": "left_earning_set",
+      "closed_since": "2026-12-09",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:ed93aa646f4046f0894bc740a7c9d38f1fbe9601f5b15d80bce70383021572f7"
     }
   ]
 }
