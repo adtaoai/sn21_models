@@ -1,7 +1,7 @@
 {
   "rule": "https://github.com/ippcteam/SN21-adtao/blob/main/docs/SN21_MODEL_PRIVACY.md",
   "from": "2026-11-16",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "released": [
     {
       "digest": "sha256:f3588a4bb55c9b51a6afa3f06c8b637320765cbf0fb24945e8b1ac587e9c22af",
@@ -970,6 +970,38 @@
       "reason": "left_earning_set",
       "closed_since": "2026-12-09",
       "copy": "ghcr.io/adtaoai/sn21-released@sha256:ed93aa646f4046f0894bc740a7c9d38f1fbe9601f5b15d80bce70383021572f7"
+    },
+    {
+      "digest": "sha256:8dbf81c17b17dc1dd211716f4d1714196c7f7b66036f52e0fa86fc5e966bb9bc",
+      "hotkey": "5CSaSMzhx6mLdeS4SJrX4t8bUaMZC3KrppmTrU4uunBA7mzQ",
+      "released_on": "2026-12-17",
+      "reason": "left_earning_set",
+      "closed_since": "2026-11-28",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:8dbf81c17b17dc1dd211716f4d1714196c7f7b66036f52e0fa86fc5e966bb9bc"
+    },
+    {
+      "digest": "sha256:a9471e3a5392ca9d5cbcfef06f27821be8dae49ca2984d2c605a565523ba64fa",
+      "hotkey": "5CkN6VWrAKs4xK4X3DF2wwXB4QFnWEQHfKXXqzYFLrkBM5mp",
+      "released_on": "2026-12-17",
+      "reason": "left_earning_set",
+      "closed_since": "2026-12-12",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:a9471e3a5392ca9d5cbcfef06f27821be8dae49ca2984d2c605a565523ba64fa"
+    },
+    {
+      "digest": "sha256:dbbef9c5e6912286cf30ef54d5bc8b9c92d44a00cf8692ea395a98ac9d041439",
+      "hotkey": "5Da546XAqKTNfhHF5zzTWB6LhjpJXfGx5ayhryA9A5dDeLsB",
+      "released_on": "2026-12-17",
+      "reason": "left_earning_set",
+      "closed_since": "2026-12-11",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:dbbef9c5e6912286cf30ef54d5bc8b9c92d44a00cf8692ea395a98ac9d041439"
+    },
+    {
+      "digest": "sha256:dde9506ec95fcf70565173474eafacefefbc1d315eb1a4fa176c0350ecf07d0b",
+      "hotkey": "5CyNhxetppJbbjneqkSN12mZpodk9e7GvPV2nLSJ8agPY2zu",
+      "released_on": "2026-12-17",
+      "reason": "left_earning_set",
+      "closed_since": "2026-12-12",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:dde9506ec95fcf70565173474eafacefefbc1d315eb1a4fa176c0350ecf07d0b"
     }
   ]
 }
