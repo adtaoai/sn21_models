@@ -1,7 +1,7 @@
 {
   "rule": "https://github.com/ippcteam/SN21-adtao/blob/main/docs/SN21_MODEL_PRIVACY.md",
   "from": "2026-11-16",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "released": [
     {
       "digest": "sha256:f3588a4bb55c9b51a6afa3f06c8b637320765cbf0fb24945e8b1ac587e9c22af",
@@ -1194,6 +1194,30 @@
       "reason": "left_earning_set",
       "closed_since": "2026-12-10",
       "copy": "ghcr.io/adtaoai/sn21-released@sha256:fe25862285ece99aa662489fc37041e47965f975377e8e124b14b1cd2a04a7ff"
+    },
+    {
+      "digest": "sha256:47b051f2ddf61f75295f0cf3202e15b5db0fe1ef0fe4bf0728418a0b70cf4cba",
+      "hotkey": "5FxgYkTahydu8oD6DUefgCuaGsAMqd24zt8A4MYeZvHYhu5B",
+      "released_on": "2026-12-26",
+      "reason": "left_earning_set",
+      "closed_since": "2026-12-10",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:47b051f2ddf61f75295f0cf3202e15b5db0fe1ef0fe4bf0728418a0b70cf4cba"
+    },
+    {
+      "digest": "sha256:7c098dbe5bbc2cb7a416405eb3e219855bb3463fc4b19ee0433e1b61e7f808d5",
+      "hotkey": "5GmeXgudLUwPibeY5jPnKXY3SFVmA8cFMJWR7XvMhR4yQDgG",
+      "released_on": "2026-12-26",
+      "reason": "left_earning_set",
+      "closed_since": "2026-11-28",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:7c098dbe5bbc2cb7a416405eb3e219855bb3463fc4b19ee0433e1b61e7f808d5"
+    },
+    {
+      "digest": "sha256:dff0a345bb9e169fccdc43eceb326d51128843e029588f8580af65a0f4a0a373",
+      "hotkey": "5EA8oAi1MszpNghaQ6GFW25kD2JWnWhNexphuawF62CwcyYH",
+      "released_on": "2026-12-26",
+      "reason": "left_earning_set",
+      "closed_since": "2026-12-21",
+      "copy": "ghcr.io/adtaoai/sn21-released@sha256:dff0a345bb9e169fccdc43eceb326d51128843e029588f8580af65a0f4a0a373"
     }
   ]
 }
