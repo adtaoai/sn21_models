@@ -3,7 +3,7 @@
 Models released under the SN21 model release rule ([SN21_MODEL_PRIVACY.md](https://github.com/ippcteam/SN21-adtao/blob/main/docs/SN21_MODEL_PRIVACY.md)).
 A released digest stays released. `copy` is the operator's public copy of the same digest.
 
-Rule observed from 2026-11-16; list as of 2026-12-27. Machine-readable: [released.json](released.json).
+Rule observed from 2026-11-16; list as of 2026-12-28. Machine-readable: [released.json](released.json).
 
 | Released on | Reason | Hotkey | Digest | Copy |
 | :--- | :--- | :--- | :--- | :--- |
@@ -164,3 +164,5 @@ Rule observed from 2026-11-16; list as of 2026-12-27. Machine-readable: [release
 | 2026-12-27 | left_earning_set | `5CJqUWqttYTAUebuSdUZY8xQ3Qbwr3TuktkGxhs7fUmxzDeb` | `sha256:a9005ecdcb29b6c3e24ef9e777aef879dbdcc48e2e39e545eee9e205bbb8cfd9` | `ghcr.io/adtaoai/sn21-released@sha256:a9005ecdcb29b6c3e24ef9e777aef879dbdcc48e2e39e545eee9e205bbb8cfd9` |
 | 2026-12-27 | left_earning_set | `5CyNhxetppJbbjneqkSN12mZpodk9e7GvPV2nLSJ8agPY2zu` | `sha256:dd1d85723fe6e1faab75fec75ef013a5c86cb170e3f60e95066c500df46546ef` | `ghcr.io/adtaoai/sn21-released@sha256:dd1d85723fe6e1faab75fec75ef013a5c86cb170e3f60e95066c500df46546ef` |
 | 2026-12-27 | left_earning_set | `5Da546XAqKTNfhHF5zzTWB6LhjpJXfGx5ayhryA9A5dDeLsB` | `sha256:e4b924b545918e3cb6551312e12615031d019fa6237b25e8a5f05b12650c3bb6` | `ghcr.io/adtaoai/sn21-released@sha256:e4b924b545918e3cb6551312e12615031d019fa6237b25e8a5f05b12650c3bb6` |
+| 2026-12-28 | left_earning_set | `5FxgYkTahydu8oD6DUefgCuaGsAMqd24zt8A4MYeZvHYhu5B` | `sha256:13cffa43a45b6578e4fca051bbcb4e5c3629b720ca66108d37f2ce9fd8f67311` | `ghcr.io/adtaoai/sn21-released@sha256:13cffa43a45b6578e4fca051bbcb4e5c3629b720ca66108d37f2ce9fd8f67311` |
+| 2026-12-28 | left_earning_set | `5Dk51DwVbjG61zbLkJZ9kUedTMXYGM2HswJeiXUszZzgmyRj` | `sha256:89b7d1912f402b4dca87df603854ae2f267c8a589980a6064c16c79f9e9fb059` | `ghcr.io/adtaoai/sn21-released@sha256:89b7d1912f402b4dca87df603854ae2f267c8a589980a6064c16c79f9e9fb059` |
